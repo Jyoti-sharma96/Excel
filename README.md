@@ -1,5 +1,11 @@
 # Excel — Data Analysis & Dashboards
 
+<div align="center">
+
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![Data Analysis](https://img.shields.io/badge/Data%20Analysis-0E6E6E?style=for-the-badge) ![Dashboard](https://img.shields.io/badge/Dashboard-F6C453?style=for-the-badge&logoColor=black)
+
+</div>
+
 Excel projects by **Jyoti Sharma** (Talent Acquisition / HR Operations, Surat, India) — from fundamentals to full analytical dashboards.
 
 ## Projects
